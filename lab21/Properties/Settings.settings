@@ -1,0 +1,21 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="lab21.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="input" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="fiveResult" Type="System.String" Scope="User">
+      <Value Profile="(Default)">пятерок: 0</Value>
+    </Setting>
+    <Setting Name="fourResult" Type="System.String" Scope="User">
+      <Value Profile="(Default)">четверок: 0</Value>
+    </Setting>
+    <Setting Name="threeResult" Type="System.String" Scope="User">
+      <Value Profile="(Default)">троек: 0</Value>
+    </Setting>
+    <Setting Name="twoResult" Type="System.String" Scope="User">
+      <Value Profile="(Default)">двоек: 0</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
